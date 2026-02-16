@@ -1,0 +1,268 @@
+ /* custom styling */
+ .navbar-custom {
+     padding: 15px 0;
+ }
+
+ .logo {
+     color: #54BD95;
+     font-weight: 700;
+     font-size: 28px;
+ }
+
+
+ .nav-link:hover {
+     color: beige !important;
+ }
+
+ .btn-signup {
+     background: #54BD95;
+     color: white;
+     border-radius: 20px;
+     padding: 6px 18px;
+     font-weight: 500;
+ }
+
+ .btn-signup:hover {
+     background: #48a884;
+     color: white;
+ }
+
+ .nav-link {
+     color: #9aa1a6 !important;
+     /* sab light */
+     font-weight: 500;
+     margin: 0 10px;
+ }
+
+ /* sirf active (Home) dark */
+ .nav-link.active {
+     color: #000 !important;
+     font-weight: 600;
+ }
+
+ /* login light grey */
+ .login-link {
+     color: #9aa1a6;
+     font-weight: 500;
+     text-decoration: none;
+ }
+
+ .hero-title {
+     font-size: 60px;
+     font-weight: 800;
+     line-height: 1.1;
+     color: #222;
+ }
+
+ .hero-text {
+     color: #6c757d;
+     max-width: 420px;
+ }
+
+ /* curve line */
+ .curve {
+     width: 220px;
+     height: 20px;
+     border-bottom: 5px solid #54BD95;
+     border-radius: 50%;
+ }
+
+ /* buttons */
+ .btn-trial {
+     background: #54BD95;
+     color: white;
+     padding: 10px 22px;
+     border-radius: 25px;
+     font-weight: 500;
+ }
+
+ .demo-link {
+     text-decoration: none;
+     color: #000;
+     font-weight: 500;
+ }
+
+ .support {
+     background: #f8f9fa;
+ }
+
+ .support-title {
+     font-size: 40px;
+     line-height: 1.2;
+ }
+
+ /* stars */
+ .stars {
+     color: #ffb400;
+     font-size: 20px;
+ }
+
+ .stars.light {
+     color: #d9d9d9;
+ }
+
+ /* feature cards */
+ .feature-card{
+    border: none;
+ }
+ .feature-box {
+     gap: 18px;
+     margin-bottom: 28px;
+     align-items: flex-start;
+ }
+
+ .icon {
+     width: 45px;
+     height: 45px;
+     background: white;
+     border-radius: 10px;
+     display: flex;
+     align-items: center;
+     justify-content: center;
+     font-size: 20px;
+     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+ }
+
+ .button12 {
+     color: white;
+     background-color: #54BD95;
+     border: none;
+ }
+
+ .pricing-section {
+     background: linear-gradient(90deg, #fff5f5, #f0fff8);
+ }
+
+ .pricing-card {
+     border-radius: 15px;
+     border: none;
+     box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+ }
+
+ .featured {
+     background: linear-gradient(180deg, #4cbf91, #3aa87d);
+     position: relative;
+     transform: scale(1.05);
+ }
+
+ .price-badge {
+     position: absolute;
+     top: -15px;
+     left: 50%;
+     transform: translateX(-50%);
+     border-radius: 20px;
+     padding: 5px 12px;
+ }
+
+ ul li {
+     margin-bottom: 8px;
+ }
+
+ .btn123 {
+     background-color: white;
+     color: black;
+     border: none;
+
+ }
+
+ .btn4 {
+     background-color: #3aa87d;
+     color: white;
+     border: none;
+ }
+
+ .feature-list li {
+     display: flex;
+     align-items: center;
+     gap: 10px;
+     margin-bottom: 10px;
+     font-size: 15px;
+ }
+
+ .feature-list i {
+     color: #28a745;
+     font-size: 18px;
+     flex-shrink: 0;
+ }
+
+ /* Featured (green card) ke liye */
+ .featured .feature-list i {
+     color: #ffffff;
+ }
+
+ .hero-section2 {
+     padding: 80px 0;
+     background: #0f172a;
+     color: #fff;
+     font-family: 'Segoe UI', sans-serif;
+
+ }
+
+ .quote {
+     font-size: 60px;
+     color: #1e293b;
+     line-height: 1;
+ }
+
+ .form-box {
+     background: #1e293b;
+     padding: 40px;
+     border-radius: 15px;
+ }
+
+ .form-control {
+     background: #0f172a;
+     border: 1px solid #334155;
+     color: #fff;
+ }
+
+ .form-control::placeholder {
+     color: #94a3b8;
+ }
+
+ .btn-custom {
+     background: #22c55e;
+     color: #fff;
+     border-radius: 8px;
+     font-weight: 500;
+ }
+
+ .btn-custom:hover {
+     background: #16a34a;
+ }
+
+ .footer {
+     padding: 60px 0 20px;
+     border-top: 1px solid #1e293b;
+     margin-top: 60px;
+   
+ }
+
+ .email-box {
+     background: #1e293b;
+     border-radius: 50px;
+     overflow: hidden;
+ }
+
+ .email-box input {
+     background: transparent;
+     border: none;
+     color: #fff;
+     padding: 12px 20px;
+     width: 100%;
+ }
+
+ .email-box button {
+     background: #22c55e;
+     border: none;
+     padding: 12px 20px;
+     color: #fff;
+ }
+
+ .avatar img {
+     width: 40px;
+     height: 40px;
+     border-radius: 50%;
+     margin-right: -10px;
+     border: 2px solid #0f172a;
+ }
